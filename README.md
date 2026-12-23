@@ -27,18 +27,6 @@ Aplicativo de serviços para carros.
 ![Figma](https://img.shields.io/badge/Figma-black?style=for-the-badge&logo=figma)
 ![Draw.io](https://img.shields.io/badge/Draw.io-black?style=for-the-badge&logo=diagrams.net)
 
-### Financial Core
-Financial Core é um sistema para organizar e visualizar finanças pessoais e compartilhadas.
-> 🛠️ Em desenvolvimento
-
-![TypeScript](https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript&logoColor=007ACC)
-![Angular](https://img.shields.io/badge/Angular-black?style=for-the-badge&logo=angular&logoColor=DD0031)
-![HTML](https://img.shields.io/badge/HTML-black?style=for-the-badge&logo=html5&logoColor=E34F26)
-![SCSS](https://img.shields.io/badge/SCSS-black?style=for-the-badge&logo=sass&logoColor=CC6699)
-![NestJS](https://img.shields.io/badge/NestJS-black?style=for-the-badge&logo=nestjs&logoColor=E0234E)
-![MySQL](https://img.shields.io/badge/MySQL-black?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![Sequelize](https://img.shields.io/badge/Sequelize-black?style=for-the-badge&logo=sequelize)
-
 ### Projeto A.V.A - Assistente Virtual Avançada
 Projeto A.V.A é um assistente virtual híbrido desenvolvido como parte de um Trabalho de Conclusão de Curso (TCC).
 > 🛠️ Em desenvolvimento
